@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Valuation Request</title>
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #010a18, #022e70);
+      margin: 0;
+      padding: 50px 0;
+      color: #333;
+    }
+
+    .container {
+      max-width: 550px;
+      background: #ffffff;
+      margin: auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+      border: 1px solid #e0e6f0;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header {
+      background: linear-gradient(90deg, #010a18, #022d5a);
+      text-align: center;
+      color: #fff;
+      padding: 40px 30px;
+      position: relative;
+        clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+
+    }
+
+    .header::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 6px;
+      background: linear-gradient(90deg, #ffce00, #bd7f0e);
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .header p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    .content {
+      padding: 40px 50px;
+      font-size: 15px;
+      line-height: 1.8;
+      background: #fafcff;
+    }
+
+    .content p {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      color: #003d99;
+      font-weight: 600;
+    }
+
+    .cta {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+
+    .button {
+      background: linear-gradient(90deg, #011a3f, #007bff);
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 40px;
+      border-radius: 50px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      box-shadow: 0 6px 16px rgba(0, 74, 173, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: inline-block;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0, 74, 173, 0.3);
+      background: linear-gradient(90deg, #002b73, #0056d6);
+    }
+
+    .divider {
+      height: 1px;
+      background: #e0e6f0;
+      margin: 20px 0;
+    }
+
+    .footer {
+      background: #000814;
+      color: #ffffff;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+      position: relative;
+    }
+
+    .footer p {
+      margin: 8px 0;
+    }
+
+.social-icons {
+  margin: 15px 0 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background: #010a22;
+  color: #ccb804;
+  font-size: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #bdca02;
+  color: #010431;
+  transform: translateY(-3px) rotate(5deg);
+}
+
+    .footer small {
+      opacity: 0.8;
+      font-size: 12px;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📄 New Valuation Request</h1>
+      <p>Notification of a newly assigned valuation task</p>
+    </div>
+
+    <div class="content">
+      <p>Dear <strong>[Valuer's Name]</strong>,</p>
+
+      <p>You have been allocated a new valuation request from client <span class="highlight">[Client Name]</span> for asset <span class="highlight">[Asset / Risk Reg No]</span>.</p>
+
+      <p>You can view the complete request and supporting documentation through the link below:</p>
+
+      <div class="cta">
+        <a href="https://nexus.ke/" class="button">View Valuation Request</a>
+      </div>
+
+      <p>Could you please acknowledge receipt once you have reviewed the request?</p>
+
+      <div class="divider"></div>
+
+      <p>Best regards,<br>
+      <strong>[Underwriter Name]</strong></p>
+    </div>
+
+    <div class="footer">
+      <div class="social-icons">
+        <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.twitter.com"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p>&copy; 2025<strong><br>[Underwriter Name]</strong></p>
+      <small>All rights reserved | Visit us at <a href="https://nexus.ke/" style="color:#ffce00; text-decoration:none;">NEXUS</a></small>
+    </div>
+  </div>
+</body>
+</html>
